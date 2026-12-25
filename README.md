@@ -4,7 +4,7 @@ A tiny interactive world where every key is a house and somebody lives in it.
 
 ## Play
 
-Open `index.html` in a browser. There is nothing to install or build.
+**[Play it here](https://neman1234.github.io/keyboard-town/)**, or open `index.html` in a browser. There is nothing to install or build.
 
 - **Press or tap a letter** to call its resident out to the square.
 - **Type a word, then press Enter** (or just pause) and they act it out.
